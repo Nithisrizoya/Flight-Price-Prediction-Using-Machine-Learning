@@ -105,6 +105,7 @@ Random Forest Regressor achieved the best performance based on evaluation metric
 The final trained model was saved using Joblib:
 
 import joblib
+
 joblib.dump(grid_search.best_estimator_, "flight_price_model.pkl")
 
 # **Deployment**
