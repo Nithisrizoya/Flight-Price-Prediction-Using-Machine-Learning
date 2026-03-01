@@ -133,3 +133,13 @@ Users can input flight details and get real-time price predictions.
 - Seaborn
 
 - Streamlit
+
+# Future Enhancements
+
+- Integration with live airline APIs
+
+- Advanced feature engineering
+
+- Cloud deployment
+
+- Interactive analytics dashboard
